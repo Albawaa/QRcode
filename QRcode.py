@@ -5,7 +5,7 @@ A simple qr code generator
 
 Arguments:
     data: data to be encoded in the QR code (you would put a link here)
-    output_path: path where generated image is put, includes the image name
+    output_path: path where generated image is created, includes the image name
 
 Optional arguments:
     -e, --embedded_image: path to the image that would appear in the center of the QR code
@@ -30,7 +30,7 @@ from PIL import Image
 
 def check_path(path: Path) -> None:
     """
-    checks if path exists, if it doesnt creates the parent directories
+    checks if path exists, if it doesn't, creates the parent directories
 
     Params:
         path (Path): path to generated image
@@ -84,3 +84,4 @@ if __name__=="__main__":
     check_path(Path(args.output_path))
     generate_qrcode(args)
     print("Generation successfull! :3")
+    
