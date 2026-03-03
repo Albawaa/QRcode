@@ -1,0 +1,6 @@
+build/
+dist/
+*_venv/
+
+*.png
+*.spec
